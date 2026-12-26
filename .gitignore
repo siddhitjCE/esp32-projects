@@ -1,0 +1,19 @@
+# ESP-IDF build outputs & local config
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/dependencies.lock
+**/managed_components/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Empty scratch placeholders
+wifi_rf_sniffer

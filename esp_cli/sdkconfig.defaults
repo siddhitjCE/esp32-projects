@@ -1,0 +1,23 @@
+# Target flash configuration (ESP32-D0WD-V3 4MB)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# Quieter bootloader so CLI banner stays clean
+CONFIG_BOOTLOADER_LOG_LEVEL_WARN=y
+CONFIG_BOOTLOADER_LOG_LEVEL=2
+
+# Allow larger stack for CLI/HTTP/TLS commands
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Enable FreeRTOS task stats for the 'tasks' command
+CONFIG_FREERTOS_USE_TRACE_FACILITY=y
+CONFIG_FREERTOS_USE_STATS_FORMATTING_FUNCTIONS=y
+
+# Enable built-in Mozilla CA bundle for HTTPS requests in 'http'
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+
+# Support WPA3 SAE + PMF when connecting to modern mobile hotspots
+CONFIG_ESP_WIFI_ENABLE_SAE_H2E=y
+
+# Enable Wi-Fi Channel State Information (CSI) for breathing/motion radar
+CONFIG_ESP_WIFI_CSI_ENABLED=y

@@ -1,0 +1,28 @@
+menu "ESP CLI Configuration"
+
+    config CLI_WIFI_SSID
+        string "Default Wi-Fi SSID"
+        default "YOUR_WIFI_SSID"
+        help
+            Default Wi-Fi SSID to connect to on boot when no custom SSID is saved in NVS.
+
+    config CLI_WIFI_PASSWORD
+        string "Default Wi-Fi Password"
+        default "YOUR_WIFI_PASSWORD"
+        help
+            Default Wi-Fi password to use on boot when no custom SSID is saved in NVS.
+
+    config CLI_WIFI_CONNECT_TIMEOUT_MS
+        int "Initial Wi-Fi connect wait timeout (ms)"
+        default 8000
+        range 1000 30000
+        help
+            Maximum time to wait for initial Wi-Fi connection before opening the CLI prompt.
+
+    config CLI_TZ
+        string "Default POSIX timezone"
+        default "IST-5:30"
+        help
+            POSIX TZ string used by the 'time' command (e.g. IST-5:30 for UTC+05:30).
+
+endmenu

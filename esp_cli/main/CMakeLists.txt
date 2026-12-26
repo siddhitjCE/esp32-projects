@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi_cli.c"
+        "net_cli.c"
+        "sys_cli.c"
+        "csi_radar.c"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES
+        console
+        esp_stdio
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        lwip
+        esp_http_client
+        esp_http_server
+        mbedtls
+        esp_driver_gpio
+        spi_flash
+        esp_timer
+)
